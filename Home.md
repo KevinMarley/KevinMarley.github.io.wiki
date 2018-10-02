@@ -5,3 +5,4 @@ This Wiki is primarily meant to serve as documentation for future developers and
 ## Contents
 - [Branches](https://github.com/KevinMarley/KevinMarley.github.io/wiki/Branches)
 - [Developing](https://github.com/KevinMarley/KevinMarley.github.io/wiki/Development)
+- [Project Files and Architecture](https://github.com/KevinMarley/KevinMarley.github.io/wiki/Project-Architecture)
