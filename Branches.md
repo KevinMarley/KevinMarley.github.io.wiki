@@ -2,6 +2,11 @@
 
 The project uses a [Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) branching model.
 
+The 3 main branches are:
+1. `master` Branch (acts more like a 'remote build')
+2. `dev` Branch (acts more like a traditional master)
+3. `next` Branch (actions more like a traditional develop)
+
 ## Master Branch
 
 Contains every build (deployment). Pushing/merging to master is never explicit. Instead, there are build/deploy scripts that are run from the [dev branch](#dev-branch).
@@ -32,6 +37,9 @@ The setup (found in .travis.yml) is as follows:
 
 ## Dev Branch
 
-Contains the most recent source code that was built and deployed. All branches such as fixes and new features should start from here.
+Contains the most recent source code that was built and deployed. `next` should branch from here, and active development will continue until a release is near. **release branches and hotfixes are the only merges into `dev`**.
 
-This is the branch that should be 'tracked' (might be considered 'master' locally). 
+
+## Next Branch
+
+Contains active feature development. Once enough features/commits are acquired, draft a release branch. The release branch should be cleaned up (including history) and then merged into `dev`. 
